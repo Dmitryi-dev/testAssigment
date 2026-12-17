@@ -1,0 +1,89 @@
+.root {
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.1rem 1.25rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+  min-height: 2rem;
+  padding: 0 0.25rem;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: 0;
+  cursor: pointer;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(120, 120, 128, 0.16);
+  color: #3c3c43;
+  transition: background-color 0.2s ease;
+}
+
+.close:hover {
+  background: rgba(120, 120, 128, 0.26);
+}
+
+.close:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.fields {
+  margin: 0;
+  display: grid;
+  gap: 0;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  overflow: hidden;
+}
+
+.fields > div {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.75rem 1rem;
+}
+
+.fields > div + div {
+  border-top: 1px solid rgba(60, 60, 67, 0.12);
+}
+
+.fields dt {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.fields dd {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.placeholder {
+  margin: 0;
+  padding: 0 0.25rem;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .close {
+    transition: none;
+  }
+}
