@@ -1,0 +1,18 @@
+.badge {
+  display: inline-block;
+  padding: 0.12rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.new {
+  background: var(--new-soft);
+  color: var(--new);
+}
+
+.inProgress {
+  background: var(--progress-soft);
+  color: var(--progress);
+}
